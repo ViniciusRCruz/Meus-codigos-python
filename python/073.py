@@ -1,0 +1,8 @@
+tabela = ('Botafogo', 'Palmeiras', 'Fortaleza', 'Flamengo', 'São Paulo', 'Internacional', 'Bahia', 'Cruzeiro', 'Atletico-MG', 'Vasco', 'Grêmio', 'Criciuma', 'Bragantino', 'Juventude', 'Athletico-PR','Fluminense','Vitória','Corinthians','Cuiabá', 'Atletico-GO')
+print(f'Os 5 primeiros são: {tabela [0:5]}')
+print(20*"=-=")
+print(f'O Z4 é: {tabela[16:]}')
+print(20*"=-=")
+print(f'Em ordem alfabetica {sorted(tabela)}')
+print(20*"=-=")
+print(f'O Vasco está {tabela.index("Vasco")+1}ª Posição')

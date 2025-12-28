@@ -1,0 +1,5 @@
+print ('===== DESAFIO 2 =====')
+dia = input(' Digite o dia do seu aniversário: ')
+mes = input(' Digite o mês: ')
+ano = input (' Digite o ano: ')
+print (' A data de nascimento: ', dia, '/' , mes, '/', ano) 
